@@ -18,4 +18,13 @@ Painel das ferramentas e sistemas em desenvolvimento. Acesso: https://luizvazj-t
 | Mesa Pronta | Sistema de gestão para restaurantes. | [Abrir sistema](https://mesa-pronta-w8li.onrender.com/) |
 | Central de Ferramentas | Página única que reúne simuladores em abas. (acesso restrito) | [Abrir central](https://claude.ai/artifact/F6sbkND35vxfvwoxrkGXt7) |
 
+## Repositório central da Mallora
+
+Este repositório é também o ponto de partida comum dos quatro sócios:
+
+- [Catálogo de ferramentas](docs/CATALOGO.md): registro obrigatório antes de criar qualquer ferramenta.
+- [Padrão de construção e passagem](docs/PADRAO.md): como uma ferramenta passa de um sócio a outro, independentemente da IA usada.
+- [Modelo de ferramenta](modelo-ferramenta/): arquivos-base (especificação, instruções para IA, testes e changelog) a copiar em cada nova ferramenta.
+- [AGENTS.md](AGENTS.md): instruções lidas por qualquer assistente de IA.
+
 Este repositório é público: não incluir dados de clientes, senhas ou documentos internos.
