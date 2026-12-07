@@ -5,7 +5,7 @@ Este arquivo orienta qualquer assistente de IA que trabalhe nesta ferramenta. Co
 ## Antes de alterar qualquer coisa
 
 1. Leia `ESPECIFICACAO.md` da ferramenta. Ela é a fonte da verdade das regras de negócio; o código apenas a executa.
-2. Confira em o catálogo do repositório central (luizvazj-tech/plataforma-de-projetos, docs/CATALOGO.md) se já existe ferramenta que faça o mesmo. Se existir, reutilize-a ou proponha a fusão, em vez de criar outra.
+2. Confira no catálogo do repositório central (luizvazj-tech/plataforma-de-projetos, docs/CATALOGO.md) se já existe ferramenta que faça o mesmo. Se existir, reutilize-a ou proponha a fusão, em vez de criar outra.
 3. Leia o `CHANGELOG.md` para saber o que mudou por último e por quem.
 
 ## Regras obrigatórias
