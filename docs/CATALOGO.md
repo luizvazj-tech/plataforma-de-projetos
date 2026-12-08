@@ -1,6 +1,6 @@
 # Catálogo de ferramentas da Mallora
 
-Regra: nenhuma ferramenta nova começa sem estar registrada aqui e conferida com os demais sócios. Para incluir, edite este arquivo por pull request. Situação em 07/12/2026.
+Regra: nenhuma ferramenta nova começa sem estar registrada aqui e conferida com os demais sócios. Para incluir, edite este arquivo por pull request. Situação em 08/12/2026.
 
 | ID | Ferramenta | Finalidade | Responsável | Repositório | Estágio | Sobrepõe-se a |
 |---|---|---|---|---|---|---|
@@ -18,9 +18,10 @@ Regra: nenhuma ferramenta nova começa sem estar registrada aqui e conferida com
 | F12 | MEI Antes e Depois | LC 238/2026 para o MEI | Luis Alfredo | sem repositório (página Claude) | Piloto | F05, F11 |
 | F13 | Fim da Escala 6x1 | Impacto da mudança de escala | Luis Alfredo | sem repositório (página Claude) | Piloto | F01 |
 | F14 | Central de Ferramentas | Simuladores em abas | Luis Alfredo | sem repositório (página Claude) | Piloto | F15 |
+| F16 | 🔵 Consultare Previdenciário | Apuração e planejamento previdenciário (CNIS) | Luis Alfredo | a localizar | A confirmar | — |
 | F15 | Plataforma de Projetos | Repositório central e painel | Luis Alfredo | plataforma-de-projetos | Em uso | F14 |
 
-Ferramentas dos demais sócios: incluir a partir de F16.
+Ferramentas dos demais sócios: incluir a partir de F17.
 
 ## Sobreposições a decidir
 

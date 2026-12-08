@@ -17,6 +17,8 @@ Painel das ferramentas e sistemas em desenvolvimento. Acesso: https://luizvazj-t
 | Calculadora de Tributos RTC (API) | API de cálculo de CBS, IBS e Imposto Seletivo nos termos da LC 214/2025. | [Abrir documentação](https://calculadora-rtc-api.onrender.com/api/swagger-ui.html) |
 | Mesa Pronta | Sistema de gestão para restaurantes. | [Abrir sistema](https://mesa-pronta-w8li.onrender.com/) |
 | Central de Ferramentas | Página única que reúne simuladores em abas. (acesso restrito) | [Abrir central](https://claude.ai/artifact/F6sbkND35vxfvwoxrkGXt7) |
+| Recuperador de Créditos do Simples | Apuração de créditos do Simples Nacional, protótipo. (acesso restrito) | [Abrir ferramenta](https://claude.ai/artifact/RTRZUGP1zwxTSfDG1Jq97t) |
+| 🔵 Consultare · Apuração e Planejamento Previdenciário | 🔵 Planejamento previdenciário da Consultare a partir do CNIS. | [Abrir planejamento](https://consultare-previdenciario.onrender.com/) |
 
 ## Repositório central da Mallora
 
